@@ -5,7 +5,8 @@ This repository contains a Java-based implementation of the classic puzzle game 
 
 The project emphasizes core OOP principles such as inheritance, polymorphism, and encapsulation to manage a grid-based game world with diverse interacting entities.
 
-<img width="742" height="766" alt="image" src="https://github.com/user-attachments/assets/f5f72d85-c606-4d52-ab8c-f7b1ed352e74" />
+
+![Sokoban](https://github.com/user-attachments/assets/290af6ff-c150-4772-952d-0822d440077e)
 
 > **Note on Language**: As this was an academic project for a Portuguese university, the source code (class names, variables, and comments) is written in **Portuguese**.
 
